@@ -147,5 +147,27 @@ namespace HRModel.ViewModel.Global
             public string SalaryTypeName { get; set; }
             public int Status { get; set; }
         }
+
+        public class SearchResultItems
+        {
+            public string Category { get; set; }
+            public string Title { get; set; }
+            public string Subtitle { get; set; }
+            public string Url { get; set; }
+            public string Icon { get; set; }
+            public string ImageUrl { get; set; }
+        }
+
+        public class GlobalSearchResultItem
+        {
+            public string Category { get; set; }
+            public string Title { get; set; }
+            public string Subtitle { get; set; }
+            public string Url { get; set; }
+            public string Icon { get; set; }
+            public string ImageUrl { get; set; }
+            public string FallbackImageUrl { get; set; }
+        }
+
     }
 }
